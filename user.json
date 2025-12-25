@@ -1,0 +1,7 @@
+// tests/golden/user_profile.json
+{
+  "id": 1,
+  "name": "Aman",
+  "email": "aman@example.com",
+  "is_active": true
+}
